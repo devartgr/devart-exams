@@ -4,7 +4,7 @@ Modern examination and quiz package for Joomla 6, designed for certification sys
 
 ![Joomla](https://img.shields.io/badge/Joomla-6.x-blue)
 ![PHP](https://img.shields.io/badge/PHP-8.3%2B-green)
-![Release](https://img.shields.io/badge/Version-1.0.7-orange)
+![Release](https://img.shields.io/badge/Version-1.0.8-orange)
 ![License](https://img.shields.io/badge/License-GPLv3-red)
 
 ---
@@ -108,6 +108,12 @@ Active exam runner, submit and result pages must remain excluded from Cloudflare
 Recommended bypass: frontend `option=com_devartexams` (or the exam menu item).
 
 Excluding only the submit URL is **not** sufficient for real exam mode.
+
+Also configure:
+
+- **Behind Load Balancer / reverse proxy** so Joomla sees the real client IP (needed for IP anonymization).
+- A Cloudflare **Rate Limiting** rule on the exam submit endpoint. The in-app submit rate guard is session-based and can be bypassed by clearing cookies.
+- Do not enable temporary/edge caching of the exam page itself.
 
 ---
 

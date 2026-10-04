@@ -3,6 +3,27 @@
     <changelog>
         <element>pkg_devartexams</element>
         <type>package</type>
+        <version>1.0.8</version>
+        <fix>
+            <item>Exam timeout now forces fail in exam mode while retaining the scored percentage.</item>
+            <item>Pending attempt tokens no longer consume max_attempts on page refresh; only completed attempts count.</item>
+            <item>Guest exams with max_attempts require login or Record Guest Results.</item>
+            <item>Levels from unpublished packages are hidden from start and submit.</item>
+        </fix>
+        <change>
+            <item>Site package/level lists use callback cache with CacheHelper invalidation.</item>
+            <item>Results and question-bank exports stream in keyset chunks with Cache-Control no-store.</item>
+            <item>Cascade deletes run in transactions; question save uses QuestionModel::saveQuestion().</item>
+            <item>Question-bank CSV export order is q.id ascending.</item>
+        </change>
+        <note>
+            <item>1.0.8 quality hardening and pre-release polish (no schema change in the polish pass).</item>
+            <item>Requires Joomla 6.0+ and PHP 8.3.0+</item>
+        </note>
+    </changelog>
+    <changelog>
+        <element>pkg_devartexams</element>
+        <type>package</type>
         <version>1.0.7</version>
         <fix>
             <item>Replaced deprecated Table::getDbo() with getDatabase() in package, level, section and question cascade deletes.</item>
