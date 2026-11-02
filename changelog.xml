@@ -3,6 +3,30 @@
     <changelog>
         <element>pkg_devartexams</element>
         <type>package</type>
+        <version>1.0.9</version>
+        <fix>
+            <item>max_attempts counts only exam attempts; learning practice no longer consumes the quota.</item>
+            <item>Submit fails closed on scoring data-load errors and restores the attempt token for retry.</item>
+            <item>Bulk section assignment rejects sections from another package.</item>
+        </fix>
+        <change>
+            <item>Cloudflare / System Page Cache documentation; conditional public cache on the exam landing page only.</item>
+            <item>Result flash is cleared after display; session stores compact attempt details.</item>
+            <item>learning_max_questions and guest_results_retention_days options; schema index cleanup.</item>
+            <item>Compact result flash payload and transactional question save.</item>
+            <item>Section quotas total cannot exceed 500 on level save.</item>
+            <item>Site SEF Router: Exam Runner URLs are menu alias only; result under that menu is /{alias}/result.</item>
+            <item>Attempt-token submit guards and submit-flow policy covered by unit tests; admin result detail i18n.</item>
+        </change>
+        <note>
+            <item>Recommended update for all DevArt Exams installations.</item>
+            <item>Requires Joomla 6.0+ and PHP 8.3.0+</item>
+            <item>Keep System Page Cache / Cloudflare bypasses for start_exam and view=result (and SEF equivalents).</item>
+        </note>
+    </changelog>
+    <changelog>
+        <element>pkg_devartexams</element>
+        <type>package</type>
         <version>1.0.8</version>
         <fix>
             <item>Exam timeout now forces fail in exam mode while retaining the scored percentage.</item>
@@ -71,47 +95,6 @@
             <item>Active exam, submit and result pages must remain excluded from Cloudflare full page cache.</item>
             <item>Requires Joomla 6.0+ and PHP 8.3.0+</item>
             <item>Recommended update for all DevArt Exams installations.</item>
-        </note>
-    </changelog>
-    <changelog>
-        <element>pkg_devartexams</element>
-        <type>package</type>
-        <version>1.0.2</version>
-        <addition>
-            <item>Added full JSON import for DevArt Exams exports from another Joomla site.</item>
-            <item>Added support for more than four answer options per question in the administrator question form and JSON import.</item>
-            <item>Added dynamic add/remove answer controls in question editing.</item>
-        </addition>
-        <fix>
-            <item>Fixed question form package filtering so levels and sections from other packages are hidden after package selection.</item>
-            <item>Added server-side validation to prevent saving a question with a level or section from a different package.</item>
-        </fix>
-        <change>
-            <item>Improved production safety for Cloudflare/full-cache environments by keeping active exam and result pages no-store.</item>
-            <item>Improved import/export workflow for site-to-site question bank migrations.</item>
-        </change>
-        <note>
-            <item>Active exam runner, submit and result pages must remain excluded from full page cache.</item>
-            <item>Recommended update for production DevArt Exams installations.</item>
-        </note>
-    </changelog>
-    <changelog>
-        <element>pkg_devartexams</element>
-        <type>package</type>
-        <version>1.0.0</version>
-        <addition>
-            <item>Initial stable public release of DevArt Exams for Joomla 6.</item>
-            <item>Added exam mode, learning mode, CSV import/export, results, analytics, data tools, image support and Joomla ACL foundation.</item>
-        </addition>
-        <change>
-            <item>Component architecture designed specifically for Joomla 6 and PHP 8.3+.</item>
-            <item>Production installer prepared for clean installation without demo data.</item>
-        </change>
-        <security>
-            <item>Added CSRF protection, ACL enforcement, safe query construction, no-store exam headers and attempt integrity protections.</item>
-        </security>
-        <note>
-            <item>Requires Joomla 6.0+ and PHP 8.3.0+</item>
         </note>
     </changelog>
 </changelogs>

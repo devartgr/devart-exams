@@ -4,7 +4,7 @@ Modern examination and quiz package for Joomla 6, designed for certification sys
 
 ![Joomla](https://img.shields.io/badge/Joomla-6.x-blue)
 ![PHP](https://img.shields.io/badge/PHP-8.3%2B-green)
-![Release](https://img.shields.io/badge/Version-1.0.8-orange)
+![Release](https://img.shields.io/badge/Version-1.0.9-orange)
 ![License](https://img.shields.io/badge/License-GPLv3-red)
 
 ---
@@ -82,7 +82,7 @@ Features:
 
 ## Installation
 
-Install `pkg_devartexams_v1.0.7.zip` through Joomla Extensions → Install.
+Install `pkg_devartexams_v1.0.9.zip` through Joomla Extensions → Install.
 
 The package contains only `com_devartexams`.
 
@@ -113,7 +113,14 @@ Also configure:
 
 - **Behind Load Balancer / reverse proxy** so Joomla sees the real client IP (needed for IP anonymization).
 - A Cloudflare **Rate Limiting** rule on the exam submit endpoint. The in-app submit rate guard is session-based and can be bypassed by clearing cookies.
+- Do not use Edge Cache TTL / “cache everything” rules that ignore origin `no-store`.
 - Do not enable temporary/edge caching of the exam page itself.
+
+### Joomla System – Page Cache
+
+`plg_system_cache` ignores component `Cache-Control: no-store`. If enabled, exclude `option=com_devartexams` (or at least `start_exam=1` and `view=result`, including SEF menu URLs). Otherwise guests can receive another visitor’s attempt token or result page.
+
+See `docs/roadmap.md` for the full site-ops checklist.
 
 ---
 
