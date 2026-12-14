@@ -3,13 +3,11 @@
     <changelog>
         <element>pkg_devartexams</element>
         <type>package</type>
-        <version>1.0.10</version>
-        <change>
-            <item>First-party code licensed under GNU GPL version 3 or later (GPL-3.0-or-later)</item>
-            <item>Full GPL-3.0 license text shipped in the package ZIP and every inner extension ZIP</item>
-            <item>GitHub repository URLs renamed to devart-exams; package installer migrates the update site</item>
-            <item>Administrator dashboard hubs for GitHub, JED, and Demo</item>
-        </change>
+        <version>1.0.11</version>
+        <fix>
+            <item>Fixed the false database schema version warning (Database version does not match manifest version)</item>
+            <item>Uninstall no longer recreates empty tables.</item>
+        </fix>
         <note>
             <item>Requires Joomla 6.0+ and PHP 8.3+</item>
             <item>Install or update using the full pkg_devartexams package only</item>
