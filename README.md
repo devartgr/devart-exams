@@ -4,7 +4,7 @@ Modern examination and quiz package for Joomla 6, designed for certification sys
 
 ![Joomla](https://img.shields.io/badge/Joomla-6.x-blue)
 ![PHP](https://img.shields.io/badge/PHP-8.3%2B-green)
-![Release](https://img.shields.io/badge/Version-1.0.10-orange)
+![Release](https://img.shields.io/badge/Version-1.0.11-orange)
 ![License](https://img.shields.io/badge/License-GPL--3.0--or--later-red)
 
 ---
@@ -80,12 +80,10 @@ Features:
 
 ---
 
-## Current version (1.0.10)
+## Current version (1.0.11)
 
-- Relicensed first-party code to GNU GPL version 3 or later (`GPL-3.0-or-later`)
-- Full GPL-3.0 license text shipped in the package ZIP and every inner extension ZIP
-- GitHub repository renamed to `devart-exams`; package installer migrates the update site URL
-- Administrator dashboard hubs: GitHub, JED, and Demo
+- Fixed the false database schema version warning after releases without a new SQL update file
+- Uninstall no longer recreates empty tables
 
 ## Installation
 
