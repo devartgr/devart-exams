@@ -1,11 +1,11 @@
-# DevArt Exams for Joomla
+# DevArt Exams
 
 Modern examination and quiz package for Joomla 6, designed for certification systems, training platforms, learning portals, educational websites, and large question banks.
 
 ![Joomla](https://img.shields.io/badge/Joomla-6.x-blue)
 ![PHP](https://img.shields.io/badge/PHP-8.3%2B-green)
-![Release](https://img.shields.io/badge/Version-1.0.9-orange)
-![License](https://img.shields.io/badge/License-GPLv3-red)
+![Release](https://img.shields.io/badge/Version-1.0.10-orange)
+![License](https://img.shields.io/badge/License-GPL--3.0--or--later-red)
 
 ---
 
@@ -80,15 +80,22 @@ Features:
 
 ---
 
+## Current version (1.0.10)
+
+- Relicensed first-party code to GNU GPL version 3 or later (`GPL-3.0-or-later`)
+- Full GPL-3.0 license text shipped in the package ZIP and every inner extension ZIP
+- GitHub repository renamed to `devart-exams`; package installer migrates the update site URL
+- Administrator dashboard hubs: GitHub, JED, and Demo
+
 ## Installation
 
-Install `pkg_devartexams_v1.0.9.zip` through Joomla Extensions → Install.
+Download the latest package ZIP from [GitHub Releases](https://github.com/devartgr/devart-exams/releases/latest) and install it through Joomla Extensions → Install.
 
 The package contains only `com_devartexams`.
 
 Joomla native updates use a single package update URL:
 
-https://raw.githubusercontent.com/devartgr/joomla-devart-exams/main/update.xml
+https://raw.githubusercontent.com/devartgr/devart-exams/main/update.xml
 
 ---
 
@@ -138,3 +145,6 @@ GNU General Public License version 3 or later.
 
 Stathopoulos Kostas - DevArt  
 https://devart.gr
+
+> DevArt is not affiliated with or endorsed by the Joomla! Project or Open Source Matters, Inc.
+> Joomla! is a registered trademark of Open Source Matters, Inc.
