@@ -3,10 +3,11 @@
     <changelog>
         <element>pkg_devartexams</element>
         <type>package</type>
-        <version>1.0.11</version>
+        <version>1.0.12</version>
         <fix>
-            <item>Fixed the false database schema version warning (Database version does not match manifest version)</item>
-            <item>Uninstall no longer recreates empty tables.</item>
+            <item>Submit with a valid attempt token always records an exam attempt; posted learning mode is ignored</item>
+            <item>Reject non-string attempt_token values before trim/cast</item>
+            <item>Replaced deprecated Database getQuery(true) with createQuery()</item>
         </fix>
         <note>
             <item>Requires Joomla 6.0+ and PHP 8.3+</item>
